@@ -1,0 +1,15 @@
+{
+    "classes": [
+        "Black Rohu",
+        "Catla",
+        "Common Carp",
+        "Grass Carp",
+        "Mirror Carp",
+        "Mrigal",
+        "Nile Tilapia",
+        "Rohu",
+        "Silver Carp",
+        "Striped Catfish"
+    ],
+    "num_classes": 10
+}
